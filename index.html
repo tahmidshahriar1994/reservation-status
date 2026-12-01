@@ -1,0 +1,118 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="300">
+<title>Reservation Bot Status</title>
+<style>
+:root { --bg:#f6f7f9; --panel:#fff; --fg:#1b1f24; --muted:#636b75; --line:#dde1e6; --ok:#1a7f4b; --warn:#a15c00; --bad:#c4312b; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14171b; --panel:#1c2026; --fg:#e7eaee; --muted:#9aa3ad; --line:#2d333b; --ok:#4cc38a; --warn:#e2a336; --bad:#f0716a; color-scheme: dark; } }
+body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:28px max(16px, env(safe-area-inset-left)); display:flex; flex-direction:column; gap:28px; }
+h1 { margin:0; font:400 30px/1.2 Georgia, "Times New Roman", serif; }
+.lede { margin:6px 0 0; color:var(--muted); }
+.cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px; display:flex; flex-direction:column; gap:8px; min-width:0; }
+.top { display:flex; justify-content:space-between; align-items:baseline; gap:8px; flex-wrap:wrap; }
+h2 { margin:0; font-size:17px; font-weight:600; }
+.pill { font-size:12px; font-weight:600; padding:2px 10px; border-radius:999px; border:1px solid currentColor; }
+.pill.ok { color:var(--ok); } .pill.warn { color:var(--warn); } .pill.bad { color:var(--bad); } .pill.idle { color:var(--muted); }
+.note { margin:0; min-height:2.6em; }
+dl { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; margin:0; font-size:12.5px; }
+dt { color:var(--muted); } dd { margin:0; overflow-wrap:anywhere; }
+.wrap { overflow-x:auto; border:1px solid var(--line); border-radius:10px; background:var(--panel); }
+table { width:100%; border-collapse:collapse; font-size:12.5px; font-variant-numeric:tabular-nums; }
+th, td { text-align:left; padding:8px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { color:var(--muted); font-weight:600; white-space:nowrap; }
+.num { text-align:right; } .muted { color:var(--muted); } .fresh { color:var(--ok); font-weight:600; }
+tr.grp td { background:var(--bg); font-weight:600; }
+.sub { margin:0 0 10px; color:var(--muted); font-size:12.5px; }
+footer { color:var(--muted); font-size:12px; }
+</style></head><body><main>
+<header><h1>Reservation Bot Status</h1><p class="lede">2 of 3 bots are running normally. Needs attention: Resy (degraded).</p></header>
+<section class="cards">
+<article class="card">
+  <div class="top"><h2>Resy</h2><span class="pill warn">Degraded</span></div>
+  <p class="note">Resy is rate-limiting time lookups. It still alerts on open dates, but without times, so HUMM&#x27;s 5:30-8:30 PM filter can&#x27;t apply.</p>
+  <dl>
+    <dt>Watching</dt><dd>Ambassadors Clubhouse, HUMM</dd>
+    <dt>Checks</dt><dd>Every minute, logged out</dd>
+    <dt>Last check</dt><dd>Today, 4:36 PM (0 min ago)</dd>
+    <dt>Last alert</dt><dd>Today, 4:02 PM (34 min ago) · HUMM</dd>
+    <dt>Alerts, 7 days</dt><dd>24</dd>
+  </dl>
+</article>
+<article class="card">
+  <div class="top"><h2>DoorDash</h2><span class="pill ok">Running</span></div>
+  <p class="note">14/14 dates checked, 0 errors</p>
+  <dl>
+    <dt>Watching</dt><dd>Or&#x27;esh, The Eighty Six, The Corner Store, Scarpetta NYC, Dante Aperitivo, Naks, Cafe Charmant</dd>
+    <dt>Checks</dt><dd>Every minute, logged out; sleeps 2-7 AM</dd>
+    <dt>Last check</dt><dd>Today, 4:36 PM (1 min ago)</dd>
+    <dt>Last alert</dt><dd>Nov 26, 3:01 PM (5 days ago) · Scarpetta NYC</dd>
+    <dt>Alerts, 7 days</dt><dd>4</dd>
+  </dl>
+</article>
+<article class="card">
+  <div class="top"><h2>DoorDash DashPass</h2><span class="pill ok">Running</span></div>
+  <p class="note">13/14 dates checked, session LIVE, 0 errors</p>
+  <dl>
+    <dt>Watching</dt><dd>Or&#x27;esh, The Eighty Six, The Corner Store, Scarpetta NYC, Dante Aperitivo, Naks, Cafe Charmant</dd>
+    <dt>Checks</dt><dd>Every ~4.5 min as a DashPass member, plus a 10 AM Cafe Charmant window; sleeps 2-7 AM</dd>
+    <dt>Last check</dt><dd>Today, 4:35 PM (2 min ago)</dd>
+    <dt>Last alert</dt><dd>Today, 4:26 PM (10 min ago) · Cafe Charmant</dd>
+    <dt>Alerts, 7 days</dt><dd>5</dd>
+  </dl>
+</article></section>
+<section><h2>What each bot is watching</h2>
+<p class="sub">Every restaurant on each bot's list, its filters, and the last table it alerted you about. Older Resy alerts show a slot count instead of the date.</p>
+<div class="wrap"><table><thead><tr><th>Restaurant</th><th>Filters</th><th>Last alerted</th><th>Table it found</th><th class="num">Alerts, 30 days</th><th class="num">All time</th></tr></thead>
+<tbody><tr class="grp"><td colspan="6">Resy</td></tr><tr><td>Ambassadors Clubhouse</td><td>party of 2 or 4</td>
+<td class="">Nov 22, 10:30 AM (9 days ago)</td>
+<td class="">2 open slots</td>
+<td class="num">2</td><td class="num">10</td></tr><tr><td>HUMM</td><td>party of 4, 5:30 PM-8:30 PM, 2+ days out</td>
+<td class="fresh">Today, 4:02 PM (34 min ago)</td>
+<td class="">1 open slot</td>
+<td class="num">97</td><td class="num">295</td></tr><tr class="grp"><td colspan="6">DoorDash</td></tr><tr><td>Or&#x27;esh</td><td>next 14 days, party of 2</td>
+<td class="">Nov 1, 1:35 PM (30 days ago)</td>
+<td class="">Sun Nov 1, 9:45 PM, party of 2</td>
+<td class="num">0</td><td class="num">9</td></tr><tr><td>The Eighty Six</td><td>next 14 days, party of 2</td>
+<td class="muted">Never</td>
+<td class="muted">—</td>
+<td class="num">0</td><td class="num">0</td></tr><tr><td>The Corner Store</td><td>next 14 days, party of 2</td>
+<td class="muted">Never</td>
+<td class="muted">—</td>
+<td class="num">0</td><td class="num">0</td></tr><tr><td>Scarpetta NYC</td><td>next 14 days, party of 2</td>
+<td class="">Nov 26, 3:01 PM (5 days ago)</td>
+<td class="">Thu Nov 26, 5:00 PM, party of 2</td>
+<td class="num">7</td><td class="num">7</td></tr><tr><td>Dante Aperitivo</td><td>next 14 days, party of 2</td>
+<td class="muted">Never</td>
+<td class="muted">—</td>
+<td class="num">0</td><td class="num">0</td></tr><tr><td>Naks</td><td>next 14 days, party of 2</td>
+<td class="muted">Never</td>
+<td class="muted">—</td>
+<td class="num">0</td><td class="num">0</td></tr><tr><td>Cafe Charmant</td><td>next 14 days, party of 2</td>
+<td class="muted">Never</td>
+<td class="muted">—</td>
+<td class="num">0</td><td class="num">0</td></tr><tr class="grp"><td colspan="6">DoorDash DashPass</td></tr><tr><td>Or&#x27;esh</td><td>next 14 days, party of 2 or 4</td>
+<td class="">Nov 20, 4:16 PM (11 days ago)</td>
+<td class="">Fri Nov 20, 5:00 PM, party of 4</td>
+<td class="num">19</td><td class="num">235</td></tr><tr><td>The Eighty Six</td><td>next 14 days, party of 2 or 4</td>
+<td class="">Nov 20, 9:45 AM (11 days ago)</td>
+<td class="">Fri Nov 20, 4:00 PM, party of 4</td>
+<td class="num">13</td><td class="num">200</td></tr><tr><td>The Corner Store</td><td>next 14 days, party of 2 or 4</td>
+<td class="">Nov 16, 12:49 PM (15 days ago)</td>
+<td class="">Sun Nov 29, 5:00 PM, party of 4</td>
+<td class="num">5</td><td class="num">285</td></tr><tr><td>Scarpetta NYC</td><td>next 14 days, party of 2 or 4</td>
+<td class="">Nov 14, 1:30 PM (17 days ago)</td>
+<td class="">Thu Nov 26, 3:00 PM, party of 4</td>
+<td class="num">3</td><td class="num">3</td></tr><tr><td>Dante Aperitivo</td><td>next 14 days, party of 2 or 4</td>
+<td class="muted">Never</td>
+<td class="muted">—</td>
+<td class="num">0</td><td class="num">0</td></tr><tr><td>Naks</td><td>next 14 days, party of 2 or 4</td>
+<td class="fresh">Today, 4:21 PM (15 min ago)</td>
+<td class="">Wed Dec 9, 6:00 PM, party of 4</td>
+<td class="num">2</td><td class="num">2</td></tr><tr><td>Cafe Charmant</td><td>next 14 days, party of 2 or 4</td>
+<td class="fresh">Today, 4:26 PM (10 min ago)</td>
+<td class="">Tue Dec 1, 9:30 PM, party of 2</td>
+<td class="num">4</td><td class="num">23</td></tr></tbody></table></div></section>
+<footer>Generated Tue Dec 01, 04:36 PM from bot_status/ on this PC. Rerun reservation_status.bat to update.</footer>
+</main></body></html>
