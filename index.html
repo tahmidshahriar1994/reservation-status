@@ -38,31 +38,31 @@ details.watch > summary:focus-visible { outline:2px solid var(--fg); outline-off
 footer { color:var(--muted); font-size:12px; }
 </style></head><body><main>
 <header><h1>Reservation Bot Status</h1>
-<p class="updated">Last updated at <time datetime="2026-12-02T09:05:03-05:00">Wed Dec 2, 9:05 AM ET</time></p>
-<p class="lede">All 3 bots are running normally.</p></header>
+<p class="updated">Last updated at <time datetime="2026-12-02T10:05:04-05:00">Wed Dec 2, 10:05 AM ET</time></p>
+<p class="lede">2 of 3 bots are running normally. Needs attention: Resy (degraded).</p></header>
 <section class="cards">
 <article class="card">
-  <div class="top"><h2>Resy</h2><span class="pill ok">Running</span></div>
-  <p class="note">10 lookups ok</p>
+  <div class="top"><h2>Resy</h2><span class="pill warn">Degraded</span></div>
+  <p class="note">Resy is rate-limiting time lookups. It still alerts on open dates, but without times, so HUMM&#x27;s 5:30-8:30 PM filter can&#x27;t apply.</p>
   <dl>
     <dt>Watching</dt><dd>Ambassadors Clubhouse, HUMM, Straker&#x27;s NYC</dd>
     <dt>Alerts go to</dt><dd>Main alerts</dd>
     <dt>Bot problems go to</dt><dd>Dev channel</dd>
     <dt>Checks</dt><dd>Every minute, logged out</dd>
-    <dt>Last check</dt><dd><time datetime="2026-12-02T09:04:23-05:00">Wed Dec 2, 9:04 AM</time></dd>
-    <dt>Last alert</dt><dd><time datetime="2026-12-02T09:02:23-05:00">Wed Dec 2, 9:02 AM</time> · HUMM</dd>
-    <dt>Alerts, 7 days</dt><dd>30</dd>
+    <dt>Last check</dt><dd><time datetime="2026-12-02T10:04:22-05:00">Wed Dec 2, 10:04 AM</time></dd>
+    <dt>Last alert</dt><dd><time datetime="2026-12-02T10:00:23-05:00">Wed Dec 2, 10:00 AM</time> · Straker&#x27;s NYC</dd>
+    <dt>Alerts, 7 days</dt><dd>36</dd>
   </dl>
 </article>
 <article class="card">
   <div class="top"><h2>DoorDash</h2><span class="pill ok">Running</span></div>
-  <p class="note">14/14 dates checked, 0 errors</p>
+  <p class="note">12/14 dates checked, 0 errors</p>
   <dl>
     <dt>Watching</dt><dd>Or&#x27;esh, The Eighty Six, The Corner Store, Scarpetta NYC, Dante Aperitivo, Naks, Cafe Charmant</dd>
     <dt>Alerts go to</dt><dd>Main alerts</dd>
     <dt>Bot problems go to</dt><dd>Dev channel</dd>
     <dt>Checks</dt><dd>Every minute, logged out; sleeps 2-7 AM</dd>
-    <dt>Last check</dt><dd><time datetime="2026-12-02T09:04:12-05:00">Wed Dec 2, 9:04 AM</time></dd>
+    <dt>Last check</dt><dd><time datetime="2026-12-02T10:04:37-05:00">Wed Dec 2, 10:04 AM</time></dd>
     <dt>Last alert</dt><dd><time datetime="2026-11-26T15:01:13-05:00">Thu Nov 26, 3:01 PM</time> · Scarpetta NYC</dd>
     <dt>Alerts, 7 days</dt><dd>4</dd>
   </dl>
@@ -75,9 +75,9 @@ footer { color:var(--muted); font-size:12px; }
     <dt>Alerts go to</dt><dd>Main alerts</dd>
     <dt>Bot problems go to</dt><dd>Dev channel</dd>
     <dt>Checks</dt><dd>Every ~4.5 min as a DashPass member, plus a 10 AM Cafe Charmant window; sleeps 2-7 AM</dd>
-    <dt>Last check</dt><dd><time datetime="2026-12-02T09:00:27-05:00">Wed Dec 2, 9:00 AM</time></dd>
-    <dt>Last alert</dt><dd><time datetime="2026-12-01T16:26:21-05:00">Tue Dec 1, 4:26 PM</time> · Cafe Charmant</dd>
-    <dt>Alerts, 7 days</dt><dd>5</dd>
+    <dt>Last check</dt><dd><time datetime="2026-12-02T09:58:53-05:00">Wed Dec 2, 9:58 AM</time></dd>
+    <dt>Last alert</dt><dd><time datetime="2026-12-02T09:45:24-05:00">Wed Dec 2, 9:45 AM</time> · The Eighty Six</dd>
+    <dt>Alerts, 7 days</dt><dd>7</dd>
   </dl>
 </article></section>
 <details class="watch"><summary><h2>What each bot is watching</h2><span class="count">17 restaurants across 3 bots</span></summary>
@@ -87,12 +87,12 @@ footer { color:var(--muted); font-size:12px; }
 <td class=""><time datetime="2026-11-22T10:30:24-05:00">Sun Nov 22, 10:30 AM</time></td>
 <td class="">2 open slots</td>
 <td class="num">2</td><td class="num">10</td></tr><tr><td>HUMM</td><td>party of 4, 5:30 PM-8:30 PM, 2+ days out</td><td>Main alerts</td>
-<td class="fresh"><time datetime="2026-12-02T09:02:23-05:00">Wed Dec 2, 9:02 AM</time></td>
-<td class="">Wed Dec 16, 5:30 PM, party of 4</td>
-<td class="num">102</td><td class="num">303</td></tr><tr><td>Straker&#x27;s NYC</td><td>party of 4, 5:30 PM-8:30 PM, 2+ days out</td><td>Main alerts</td>
-<td class="muted">Never</td>
-<td class="muted">—</td>
-<td class="num">0</td><td class="num">0</td></tr><tr class="grp"><td colspan="7">DoorDash</td></tr><tr><td>Or&#x27;esh</td><td>next 14 days, party of 2</td><td>Main alerts</td>
+<td class="fresh"><time datetime="2026-12-02T09:38:24-05:00">Wed Dec 2, 9:38 AM</time></td>
+<td class="">Thu Dec 31, date open, party of 4</td>
+<td class="num">107</td><td class="num">308</td></tr><tr><td>Straker&#x27;s NYC</td><td>party of 4, 5:30 PM-8:30 PM, 2+ days out</td><td>Main alerts</td>
+<td class="fresh"><time datetime="2026-12-02T10:00:23-05:00">Wed Dec 2, 10:00 AM</time></td>
+<td class="">Wed Dec 16, date open, party of 4</td>
+<td class="num">1</td><td class="num">1</td></tr><tr class="grp"><td colspan="7">DoorDash</td></tr><tr><td>Or&#x27;esh</td><td>next 14 days, party of 2</td><td>Main alerts</td>
 <td class=""><time datetime="2026-11-01T13:35:39-05:00">Sun Nov 1, 1:35 PM</time></td>
 <td class="">Sun Nov 1, 9:45 PM, party of 2</td>
 <td class="num">0</td><td class="num">9</td></tr><tr><td>The Eighty Six</td><td>next 14 days, party of 2</td><td>Main alerts</td>
@@ -116,10 +116,10 @@ footer { color:var(--muted); font-size:12px; }
 <td class="num">0</td><td class="num">0</td></tr><tr class="grp"><td colspan="7">DoorDash DashPass</td></tr><tr><td>Or&#x27;esh</td><td>next 14 days, party of 2 or 4</td><td>Main alerts</td>
 <td class=""><time datetime="2026-11-20T16:16:42-05:00">Fri Nov 20, 4:16 PM</time></td>
 <td class="">Fri Nov 20, 5:00 PM, party of 4</td>
-<td class="num">19</td><td class="num">235</td></tr><tr><td>The Eighty Six</td><td>next 14 days, party of 2 or 4</td><td>Main alerts</td>
-<td class=""><time datetime="2026-11-20T09:45:37-05:00">Fri Nov 20, 9:45 AM</time></td>
-<td class="">Fri Nov 20, 4:00 PM, party of 4</td>
-<td class="num">13</td><td class="num">200</td></tr><tr><td>The Corner Store</td><td>next 14 days, party of 2 or 4</td><td>Main alerts</td>
+<td class="num">17</td><td class="num">235</td></tr><tr><td>The Eighty Six</td><td>next 14 days, party of 2 or 4</td><td>Main alerts</td>
+<td class="fresh"><time datetime="2026-12-02T09:45:24-05:00">Wed Dec 2, 9:45 AM</time></td>
+<td class="">Wed Dec 2, 4:15 PM, party of 2</td>
+<td class="num">15</td><td class="num">202</td></tr><tr><td>The Corner Store</td><td>next 14 days, party of 2 or 4</td><td>Main alerts</td>
 <td class=""><time datetime="2026-11-16T12:49:52-05:00">Mon Nov 16, 12:49 PM</time></td>
 <td class="">Sun Nov 29, 5:00 PM, party of 4</td>
 <td class="num">5</td><td class="num">285</td></tr><tr><td>Scarpetta NYC</td><td>next 14 days, party of 2 or 4</td><td>Main alerts</td>
@@ -135,7 +135,7 @@ footer { color:var(--muted); font-size:12px; }
 <td class="fresh"><time datetime="2026-12-01T16:26:21-05:00">Tue Dec 1, 4:26 PM</time></td>
 <td class="">Tue Dec 1, 9:30 PM, party of 2</td>
 <td class="num">4</td><td class="num">23</td></tr></tbody></table></div></details>
-<footer>Updated <time datetime="2026-12-02T09:05:03-05:00">Wed Dec 02, 09:05 AM ET</time> from the bots' status files. Republished every hour.</footer>
+<footer>Updated <time datetime="2026-12-02T10:05:04-05:00">Wed Dec 02, 10:05 AM ET</time> from the bots' status files. Republished every hour.</footer>
 </main>
 <script>
 document.querySelectorAll("time[datetime]").forEach(function (t) {
