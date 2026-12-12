@@ -38,20 +38,20 @@ details.watch > summary:focus-visible { outline:2px solid var(--fg); outline-off
 footer { color:var(--muted); font-size:12px; }
 </style></head><body><main>
 <header><h1>Reservation Bot Status</h1>
-<p class="updated">Last updated at <time datetime="2026-12-11T20:05:05-05:00">Fri Dec 11, 8:05 PM ET</time></p>
-<p class="lede">1 of 3 bots are running normally. Needs attention: Resy (degraded), DoorDash DashPass (paused).</p></header>
+<p class="updated">Last updated at <time datetime="2026-12-11T21:05:05-05:00">Fri Dec 11, 9:05 PM ET</time></p>
+<p class="lede">2 of 3 bots are running normally. Needs attention: DoorDash DashPass (paused).</p></header>
 <section class="cards">
 <article class="card">
-  <div class="top"><h2>Resy</h2><span class="pill warn">Degraded</span></div>
-  <p class="note">Resy is rate-limiting time lookups. It still alerts on open dates, but without times, so HUMM&#x27;s 5:30-8:30 PM filter can&#x27;t apply.</p>
+  <div class="top"><h2>Resy</h2><span class="pill ok">Running</span></div>
+  <p class="note">13 lookups ok</p>
   <dl>
     <dt>Watching</dt><dd>Ambassadors Clubhouse, HUMM, Straker&#x27;s NYC</dd>
     <dt>Alerts go to</dt><dd>Main alerts</dd>
     <dt>Bot problems go to</dt><dd>Dev channel</dd>
     <dt>Checks</dt><dd>Every minute, logged out</dd>
-    <dt>Last check</dt><dd><time datetime="2026-12-11T20:04:24-05:00">Fri Dec 11, 8:04 PM</time></dd>
-    <dt>Last alert</dt><dd><time datetime="2026-12-11T19:05:24-05:00">Fri Dec 11, 7:05 PM</time> · HUMM</dd>
-    <dt>Alerts, 7 days</dt><dd>116</dd>
+    <dt>Last check</dt><dd><time datetime="2026-12-11T21:04:24-05:00">Fri Dec 11, 9:04 PM</time></dd>
+    <dt>Last alert</dt><dd><time datetime="2026-12-11T20:18:24-05:00">Fri Dec 11, 8:18 PM</time> · HUMM</dd>
+    <dt>Alerts, 7 days</dt><dd>120</dd>
   </dl>
 </article>
 <article class="card">
@@ -62,7 +62,7 @@ footer { color:var(--muted); font-size:12px; }
     <dt>Alerts go to</dt><dd>Main alerts</dd>
     <dt>Bot problems go to</dt><dd>Dev channel</dd>
     <dt>Checks</dt><dd>Every minute, logged out; sleeps 2-7 AM</dd>
-    <dt>Last check</dt><dd><time datetime="2026-12-11T20:04:13-05:00">Fri Dec 11, 8:04 PM</time></dd>
+    <dt>Last check</dt><dd><time datetime="2026-12-11T21:04:14-05:00">Fri Dec 11, 9:04 PM</time></dd>
     <dt>Last alert</dt><dd><time datetime="2026-12-11T15:03:13-05:00">Fri Dec 11, 3:03 PM</time> · Naks</dd>
     <dt>Alerts, 7 days</dt><dd>3</dd>
   </dl>
@@ -87,9 +87,9 @@ footer { color:var(--muted); font-size:12px; }
 <td class=""><time datetime="2026-11-22T10:30:24-05:00">Sun Nov 22, 10:30 AM</time></td>
 <td class="">2 open slots</td>
 <td class="num">2</td><td class="num">10</td></tr><tr><td>HUMM</td><td>party of 4, 5:30 PM-8:30 PM, 2+ days out</td><td>Main alerts</td>
-<td class="fresh"><time datetime="2026-12-11T19:05:24-05:00">Fri Dec 11, 7:05 PM</time></td>
-<td class="">Wed Dec 16, date open, party of 4</td>
-<td class="num">211</td><td class="num">445</td></tr><tr><td>Straker&#x27;s NYC</td><td>party of 4, 5:30 PM-8:30 PM, 2+ days out</td><td>Main alerts</td>
+<td class="fresh"><time datetime="2026-12-11T20:18:24-05:00">Fri Dec 11, 8:18 PM</time></td>
+<td class="">Fri Jan 1, 5:30 PM, party of 4</td>
+<td class="num">215</td><td class="num">449</td></tr><tr><td>Straker&#x27;s NYC</td><td>party of 4, 5:30 PM-8:30 PM, 2+ days out</td><td>Main alerts</td>
 <td class="fresh"><time datetime="2026-12-11T10:33:23-05:00">Fri Dec 11, 10:33 AM</time></td>
 <td class="">Thu Dec 24, date open, party of 4</td>
 <td class="num">25</td><td class="num">25</td></tr><tr class="grp"><td colspan="7">DoorDash</td></tr><tr><td>Or&#x27;esh</td><td>next 14 days, party of 2</td><td>Main alerts</td>
@@ -135,7 +135,7 @@ footer { color:var(--muted); font-size:12px; }
 <td class=""><time datetime="2026-12-06T16:17:04-05:00">Sun Dec 6, 4:17 PM</time></td>
 <td class="">Mon Dec 7, 5:15 PM, party of 4</td>
 <td class="num">32</td><td class="num">51</td></tr></tbody></table></div></details>
-<footer>Updated <time datetime="2026-12-11T20:05:05-05:00">Fri Dec 11, 08:05 PM ET</time> from the bots' status files. Republished every hour.</footer>
+<footer>Updated <time datetime="2026-12-11T21:05:05-05:00">Fri Dec 11, 09:05 PM ET</time> from the bots' status files. Republished every hour.</footer>
 </main>
 <script>
 document.querySelectorAll("time[datetime]").forEach(function (t) {
